@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-pages/
+delivery-matiere/
+*.mp4
+*.mp3
+*.zip
+.review/
+test-results/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
